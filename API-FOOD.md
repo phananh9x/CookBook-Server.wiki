@@ -8,9 +8,12 @@ Get : https://cookbook-server.herokuapp.com/food/:categoryId
 
 POST : https://cookbook-server.herokuapp.com/food/:categoryId
 
+```
+
+```
 
 # Get DetailFood
-Get : https://cookbook-server.herokuapp.com/food/:categoryId
+Get : https://cookbook-server.herokuapp.com/foods/:foodId
 ```
 
 ```

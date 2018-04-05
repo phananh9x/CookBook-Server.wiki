@@ -293,17 +293,9 @@ Get : https://cookbook-server.herokuapp.com/food/:foodId/detail
 
 # Create foods
 
-POST : https://cookbook-server.herokuapp.com/food/:categoryId
+POST : https://cookbook-server.herokuapp.com/food/:categoryId/create
 
 ```
 
 ```
 
-
-# Create foods
-
-POST : https://cookbook-server.herokuapp.com/food/:categoryId
-
-```
-
-```

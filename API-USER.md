@@ -9,8 +9,13 @@ POST : https://cookbook-server.herokuapp.com/users/sign_in
 result=>>
 ```
 {
-  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InBoYW5hbmgxMjNxcXFAZ21haWwuY29tIiwiZnVsbE5hbWUiOiJQaGFuIGFuaCIsIl9pZCI6IjVhYWE0MTU1YjM4Yjg3MjBjODAxNWM1MCIsImlhdCI6MTUyMTI1NDYxMn0.NiFppga8Atgp53Bcgi5c6mwnPJVvznKRQyJLijQX2Kw",
-  "fullName": "Phan anh"
+    "statusCode": 200,
+    "result": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InBoYW5hbmgxMjNxcXFAZ21haWwuY29tIiwiZnVsbE5hbWUiOiJQaGFuIGFuaCIsIl9pZCI6IjVhYWE0MTU1YjM4Yjg3MjBjODAxNWM1MCIsImlhdCI6MTUyMzQ2MjMwNX0.opgP3SjcAYe5WKu7q1N_kENJrYtR-mcq2I5D6gZXIQc",
+        "fullName": "Phan anh",
+        "_id": "5aaa4155b38b8720c8015c50",
+        "email": "phananh123qqq@gmail.com"
+    }
 }
 ```
 # SignUp

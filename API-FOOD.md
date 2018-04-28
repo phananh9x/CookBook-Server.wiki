@@ -294,8 +294,79 @@ Get : https://cookbook-server.herokuapp.com/food/:foodId/detail
 # Create foods
 
 POST : https://cookbook-server.herokuapp.com/food/:categoryId/create
+```
+name:trà sửa1
+categoryId:5aaaa1c58e73fd260c77e894
+image:https://media.cooky.vn/recipe/g3/20396/s750x468/recipe20396-636341851061128011.jpg
+favourite:5aaa4155b38b8720c8015c50
+```
+==>> 
+```
+{
+    "success": true,
+    "results": {
+        "materials": [],
+        "content": [],
+        "favourite": [
+            "5aaa4155b38b8720c8015c50"
+        ],
+        "_id": "5ae40de7fcce9c32181b1bbe",
+        "name": "trà sửa1",
+        "categoryId": "5aaaa1c58e73fd260c77e894",
+        "image": "https://media.cooky.vn/recipe/g3/20396/s750x468/recipe20396-636341851061128011.jpg",
+        "created": "2018-04-28T06:00:07.182Z",
+        "__v": 0
+    }
+}
+```
+# Update foods
 
+POST : https://cookbook-server.herokuapp.com/food/:categoryId/update
+```
+name:trà sửa2
+categoryId:5aaaa1c58e73fd260c77e894
+image:https://media.cooky.vn/recipe/g3/20396/s750x468/recipe20396-636341851061128011.jpg
+favourite:5aaa4155b38b8720c8015c51
+```
+==>> 
+```
+{
+    "success": true,
+    "results": {
+        "materials": [],
+        "content": [],
+        "favourite": [
+            "5aaa4155b38b8720c8015c51"
+        ],
+        "created": "2018-04-28T06:02:35.474Z",
+        "_id": "5ae40e7bfcce9c32181b1bbf",
+        "name": "trà sửa2",
+        "categoryId": "5aaaa1c58e73fd260c77e894",
+        "image": "https://media.cooky.vn/recipe/g3/20396/s750x468/recipe20396-636341851061128011.jpg",
+        "__v": 0
+    }
+}
 ```
 
-```
+# Deletefoods
 
+POST : https://cookbook-server.herokuapp.com/food/:categoryId/delete
+==> Result
+```
+{
+    "success": true,
+    "results": {
+        "materials": [],
+        "content": [],
+        "favourite": [
+            "5aaa4155b38b8720c8015c51"
+        ],
+        "created": "2018-04-28T06:02:35.474Z",
+        "_id": "5ae40e7bfcce9c32181b1bbf",
+        "name": "trà sửa2",
+        "categoryId": "5aaaa1c58e73fd260c77e894",
+        "image": "https://media.cooky.vn/recipe/g3/20396/s750x468/recipe20396-636341851061128011.jpg",
+        "__v": 0
+    }
+}
+```

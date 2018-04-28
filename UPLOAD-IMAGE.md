@@ -22,7 +22,9 @@ URL PATH REAL :https://cookbook-server.herokuapp.com/images/uploads/file-1524896
 CREATE : https://cookbook-server.herokuapp.com/image/
 ```
 {file : gitlab-stacked_wm_no_bg-300x300.png}
-``` ==>>
+```
+Result  ==>>
+
 ```
 {
     "success": true,

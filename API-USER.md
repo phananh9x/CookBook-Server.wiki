@@ -37,3 +37,43 @@ result=>>
     "__v": 0
 }
 ```
+
+# Update
+POST : https://cookbook-server.herokuapp.com/users/:userId/update
+
+```
+email:12
+password:12
+fullName:phan anh2
+```
+
+==>> sesult 
+```
+{
+    "success": true,
+    "results": {
+        "created": "2018-04-28T05:46:53.300Z",
+        "_id": "5ae40acdc169df1de4c8170c",
+        "email": "12",
+        "fullName": "phan anh2",
+        "hash_password": "$2a$10$2cMcPpVw9VIqiDh6CWedx.SIfiy3DJZ7W.csvI1GRNsT9flc0Ruqm",
+        "__v": 0
+    }
+}
+```
+# Delete
+POST : https://cookbook-server.herokuapp.com/users/:userId/delete
+
+```
+{
+    "success": true,
+    "results": {
+        "created": "2018-04-15T06:41:53.675Z",
+        "_id": "5ad2f431352333001429eec0",
+        "email": "123@gmail.com",
+        "fullName": "phan anh",
+        "hash_password": "$2a$10$r.18cYBRDKp4AwnA8yDrV.NUmYVzGfDUrPAbdsNk7GiVzKRNS0GSq",
+        "__v": 0
+    }
+}
+```

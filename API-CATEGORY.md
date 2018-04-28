@@ -58,3 +58,44 @@ Result =>>
     "__v": 0
 }
 ```
+
+# Update
+POST: https://cookbook-server.herokuapp.com/category/:categoryId/update
+```
+{
+    "name": "trà sửa1",
+    "image": "https://www.cooky.vn/Content/img/cate/recipe19886-636296080044257040.jpg"
+}
+```
+Result =>>
+
+```
+{
+    "success": true,
+    "results": {
+        "created": "2018-04-28T05:55:45.845Z",
+        "_id": "5ae40ce111b1e21e6c388203",
+        "name": "trà sửa1",
+        "image": "https://www.cooky.vn/Content/img/cate/recipe19886-636296080044257040.jpg",
+        "__v": 0
+    }
+}
+```
+
+
+# Delete
+POST: https://cookbook-server.herokuapp.com/category/:categoryId/delete
+Result =>>
+
+```
+{
+    "success": true,
+    "results": {
+        "created": "2018-04-28T05:55:45.845Z",
+        "_id": "5ae40ce111b1e21e6c388203",
+        "name": "trà sửa1",
+        "image": "https://www.cooky.vn/Content/img/cate/recipe19886-636296080044257040.jpg",
+        "__v": 0
+    }
+}
+```

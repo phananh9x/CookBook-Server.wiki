@@ -321,7 +321,7 @@ favourite:5aaa4155b38b8720c8015c50
 ```
 # Update foods
 
-POST : https://cookbook-server.herokuapp.com/food/:categoryId/update
+POST : https://cookbook-server.herokuapp.com/food/:foodId/update
 ```
 name:trà sửa2
 categoryId:5aaaa1c58e73fd260c77e894
@@ -350,7 +350,7 @@ favourite:5aaa4155b38b8720c8015c51
 
 # Deletefoods
 
-POST : https://cookbook-server.herokuapp.com/food/:categoryId/delete
+POST : https://cookbook-server.herokuapp.com/food/:foodId/delete
 ==> Result
 ```
 {

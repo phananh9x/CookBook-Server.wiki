@@ -16,7 +16,7 @@ GET : https://cookbook-server.herokuapp.com/image/5ae6883e81fa6000144a5e0b
     }
 }
 ```
-URL PATH REAL :https://cookbook-server.herokuapp.com/images/uploads/file-1524896401110
+URL PATH REAL :https://cookbook-server.herokuapp.com/images/uploads/file-1525057597659-Untitled1.png
 
 
 POST : https://cookbook-server.herokuapp.com/image/

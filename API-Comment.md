@@ -75,8 +75,9 @@ https://cookbook-server.herokuapp.com/comment/:foodId
 
 # POST 
 https://cookbook-server.herokuapp.com/comment/:foodId/create
+```
 content:Món này dễ làm
-
+```
 ==>>
 ```
 {

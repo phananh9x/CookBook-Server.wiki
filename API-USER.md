@@ -22,7 +22,7 @@ GET: https://cookbook-server.herokuapp.com/users/:userId/info
     ]
 }
 ```
-#Login
+# Login
 POST : https://cookbook-server.herokuapp.com/users/sign_in
 ```
 {

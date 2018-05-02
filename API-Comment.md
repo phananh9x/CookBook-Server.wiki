@@ -5,68 +5,30 @@ https://cookbook-server.herokuapp.com/comment/:foodId
     "success": true,
     "results": [
         {
-            "created": "2018-04-30T16:49:30.245Z",
-            "_id": "5ae7491a7ade20001487372a",
+            "created": "2018-05-02T15:54:21.300Z",
+            "_id": "5ae9df2d6e75ca001488943d",
+            "content": "hay nha",
             "username": "phananh123qqq@gmail.com",
-            "content": "Món này quá ngon 1 !!!!",
             "foodId": "5aad4ab4eebf249328b4a48a",
+            "image": "https://s1.bloganchoi.com/wp-content/uploads/2017/05/10.jpg",
             "__v": 0
         },
         {
-            "created": "2018-04-30T16:49:33.709Z",
-            "_id": "5ae7491d7ade20001487372b",
+            "created": "2018-05-02T15:57:35.994Z",
+            "_id": "5ae9dfef6e75ca001488943e",
+            "content": "đẹp nha",
             "username": "phananh123qqq@gmail.com",
-            "content": "Món này quá ngon 1 !!!!",
             "foodId": "5aad4ab4eebf249328b4a48a",
+            "image": "https://s1.bloganchoi.com/wp-content/uploads/2017/05/10.jpg",
             "__v": 0
         },
         {
-            "created": "2018-04-30T16:49:28.344Z",
-            "_id": "5ae749187ade200014873729",
-            "username": "phananh123qqq@gmail.com",
-            "content": "Cảm ơn công thức của bạn nha. Mình thích ớt chuông và nấm nên cho thêm vào nữa nè. Ngon lắm ạ",
+            "created": "2018-05-02T16:05:17.055Z",
+            "_id": "5ae9e1bd6e75ca001488943f",
+            "content": "món này dễ làm!",
+            "username": "phananh123qqq1@gmail.com",
             "foodId": "5aad4ab4eebf249328b4a48a",
-            "__v": 0,
-            "image": "http://via.placeholder.com/150x150"
-        },
-        {
-            "created": "2018-05-01T08:39:12.034Z",
-            "_id": "5ae827b03c7c8d00146d7dc6",
-            "content": "hay quá",
-            "username": "phananh123qqq@gmail.com",
-            "foodId": "5aad4ab4eebf249328b4a48a",
-            "__v": 0
-        },
-        {
-            "created": "2018-05-01T08:39:19.606Z",
-            "_id": "5ae827b73c7c8d00146d7dc7",
-            "content": "hay quá hihihi",
-            "username": "phananh123qqq@gmail.com",
-            "foodId": "5aad4ab4eebf249328b4a48a",
-            "__v": 0
-        },
-        {
-            "created": "2018-05-01T08:45:42.951Z",
-            "_id": "5ae829363c7c8d00146d7dc8",
-            "content": "haha",
-            "username": "phananh123qqq@gmail.com",
-            "foodId": "5aad4ab4eebf249328b4a48a",
-            "__v": 0
-        },
-        {
-            "created": "2018-05-01T08:45:51.666Z",
-            "_id": "5ae8293f3c7c8d00146d7dc9",
-            "content": "haha",
-            "username": "phananh123qqq@gmail.com",
-            "foodId": "5aad4ab4eebf249328b4a48a",
-            "__v": 0
-        },
-        {
-            "created": "2018-05-01T08:46:12.518Z",
-            "_id": "5ae829543c7c8d00146d7dca",
-            "content": "hhihi",
-            "username": "phananh123qqq@gmail.com",
-            "foodId": "5aad4ab4eebf249328b4a48a",
+            "image": "https://i1.wp.com/www.winhelponline.com/blog/wp-content/uploads/2017/12/user.png?resize=256%2C256&quality=100",
             "__v": 0
         }
     ]

@@ -45,11 +45,12 @@ content:Món này dễ làm
 {
     "success": true,
     "results": {
-        "_id": "5ae864ab4df4e51da8e0f043",
-        "content": "Món này dễ làm",
+        "_id": "5ae9e6447ce410321c4a674a",
+        "content": "hay nha!!!",
         "foodId": "5aad4ab4eebf249328b4a48a",
         "username": "phananh123qqq@gmail.com",
-        "created": "2018-05-01T12:59:23.297Z",
+        "image": "https://s1.bloganchoi.com/wp-content/uploads/2017/05/10.jpg",
+        "created": "2018-05-02T16:24:36.003Z",
         "__v": 0
     }
 }

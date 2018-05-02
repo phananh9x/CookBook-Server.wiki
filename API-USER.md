@@ -1,4 +1,28 @@
-# Login
+# Get info
+GET: https://cookbook-server.herokuapp.com/users/:userId/info
+==>>
+```
+{
+    "success": true,
+    "results": [
+        {
+            "created": "2018-03-15T09:48:05.877Z",
+            "_id": "5aaa4155b38b8720c8015c50",
+            "email": "phananh123qqq@gmail.com",
+            "fullName": "Nhat Anh",
+            "gender": true,
+            "phone": "0989888888",
+            "bithday": "2018-03-15T09:48:05.877Z",
+            "address": "97 Man thien quan 9 tp Ho Chi Minh",
+            "hash_password": "$2a$10$Yj8DcVYOgT9InKwNrZ0wT.vaJXEZ6oTraTD6350rzEorsIkL39R9S",
+            "__v": 0,
+            "birthday": "1996-12-12T00:00:00.000Z",
+            "image": "https://s1.bloganchoi.com/wp-content/uploads/2017/05/10.jpg"
+        }
+    ]
+}
+```
+#Login
 POST : https://cookbook-server.herokuapp.com/users/sign_in
 ```
 {

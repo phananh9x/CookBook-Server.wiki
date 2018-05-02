@@ -9,12 +9,17 @@ POST : https://cookbook-server.herokuapp.com/users/sign_in
 result=>>
 ```
 {
-    "statusCode": 200,
-    "result": {
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InBoYW5hbmgxMjNxcXFAZ21haWwuY29tIiwiZnVsbE5hbWUiOiJQaGFuIGFuaCIsIl9pZCI6IjVhYWE0MTU1YjM4Yjg3MjBjODAxNWM1MCIsImlhdCI6MTUyMzQ2MjMwNX0.opgP3SjcAYe5WKu7q1N_kENJrYtR-mcq2I5D6gZXIQc",
-        "fullName": "Phan anh",
+    "success": true,
+    "results": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InBoYW5hbmgxMjNxcXFAZ21haWwuY29tIiwiZnVsbE5hbWUiOiJOaGF0IEFuaCIsIl9pZCI6IjVhYWE0MTU1YjM4Yjg3MjBjODAxNWM1MCIsInBob25lIjoiMDk4OTg4ODg4OCIsImFkZHJlc3MiOiI5NyBNYW4gdGhpZW4gcXVhbiA5IHRwIEhvIENoaSBNaW5oIiwiZ2VuZGVyIjp0cnVlLCJiaXJ0aGRheSI6IjE5OTYtMTItMTJUMDA6MDA6MDAuMDAwWiIsImlhdCI6MTUyNTI3NDUxOH0.SWxNngIwIhIOlb-XncrwQwfUrLOT0ijc8zFqoa3W2y4",
+        "fullName": "Nhat Anh",
         "_id": "5aaa4155b38b8720c8015c50",
-        "email": "phananh123qqq@gmail.com"
+        "email": "phananh123qqq@gmail.com",
+        "phone": "0989888888",
+        "address": "97 Man thien quan 9 tp Ho Chi Minh",
+        "gender": true,
+        "birthday": "1996-12-12T00:00:00.000Z",
+        "image": "https://s1.bloganchoi.com/wp-content/uploads/2017/05/10.jpg"
     }
 }
 ```

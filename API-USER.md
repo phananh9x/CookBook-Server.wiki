@@ -58,11 +58,14 @@ POST : https://cookbook-server.herokuapp.com/users/register
 result=>>
 ```
 {
-    "_id": "5aaa4223b38b8720c8015c51",
-    "email": "123",
-    "fullName": "Phan anh",
-    "created": "2018-03-15T09:51:31.117Z",
-    "__v": 0
+    "success": true,
+    "results": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImNyZWF0ZWQiOiIyMDE4LTA1LTAzVDAzOjMxOjM3LjA5MFoiLCJfaWQiOiI1YWVhODI5OTllNjViZTJmYTgzMGU4OWUiLCJlbWFpbCI6IjFAZ21haWwuY29tIiwiZnVsbE5hbWUiOiJwaGFuIGFuaCIsImltYWdlIjoiaHR0cHM6Ly9lbmNyeXB0ZWQtdGJuMC5nc3RhdGljLmNvbS9pbWFnZXM_cT10Ym46QU5kOUdjUnUtcjBtZi1QckhqZXE5dzFHSDFNTjZKdTFHTThaYkJsWFZaSVplM0dQMHE2RXVZcHYiLCJoYXNoX3Bhc3N3b3JkIjoiJDJhJDEwJFFaQm1sR3V3U3BZNTFsWXdIeThSZS5jbERuQUxFOUUvNGVoVzB3QlRIaEtDbTBCVmF0eTN5IiwiX192IjowfSwiaWF0IjoxNTI1MzE4MzIxfQ.ckxYiHhBrh1X-poOMa1mi-il-2MnfBQsZT5G63FHuaM",
+        "fullName": "phan anh",
+        "_id": "5aea82999e65be2fa830e89e",
+        "email": "phananh123qqq@gmail.com",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu-r0mf-PrHjeq9w1GH1MN6Ju1GM8ZbBlXVZIZe3GP0q6EuYpv"
+    }
 }
 ```
 

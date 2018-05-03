@@ -14,7 +14,6 @@ GET: https://cookbook-server.herokuapp.com/users/:userId/info
             "phone": "0989888888",
             "bithday": "2018-03-15T09:48:05.877Z",
             "address": "97 Man thien quan 9 tp Ho Chi Minh",
-            "hash_password": "$2a$10$Yj8DcVYOgT9InKwNrZ0wT.vaJXEZ6oTraTD6350rzEorsIkL39R9S",
             "__v": 0,
             "birthday": "1996-12-12T00:00:00.000Z",
             "image": "https://s1.bloganchoi.com/wp-content/uploads/2017/05/10.jpg"
@@ -84,8 +83,8 @@ fullName:phan anh2
         "created": "2018-04-28T05:46:53.300Z",
         "_id": "5ae40acdc169df1de4c8170c",
         "email": "12",
-        "fullName": "phan anh2",
-        "hash_password": "$2a$10$2cMcPpVw9VIqiDh6CWedx.SIfiy3DJZ7W.csvI1GRNsT9flc0Ruqm",
+        "fullName": "phan anh2"
+       
         "__v": 0
     }
 }
